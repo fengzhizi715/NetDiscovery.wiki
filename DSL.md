@@ -1,0 +1,51 @@
+
+使用 DSL 来创建一个爬虫并运行:
+
+```kotlin
+        val spider = spider {
+
+            name = "tony"
+
+            urls = listOf("http://www.163.com/","https://www.baidu.com/")
+
+            pipelines = setOf(ConsolePipeline())
+        }
+
+        spider.run()
+```
+
+它等价于下面的java代码
+
+```java
+        Spider.create().name("tony1")
+                .url("http://www.163.com/", "https://www.baidu.com/")
+                .pipeline(new ConsolePipeline())
+                .run();
+```
+
+还可以使用 DSL 来创建 SpiderEngine：
+
+```kotlin
+        val spiderEngine = spiderEngine {
+
+            port = 7070
+
+            addSpider {
+
+                name = "tony1"
+            }
+
+            addSpider {
+
+                name = "tony2"
+                urls = listOf("https://www.baidu.com")
+            }
+        }
+
+        val spider = spiderEngine.getSpider("tony1")
+
+        spider.repeatRequest(10000,"https://github.com/fengzhizi715")
+                .initialDelay(10000)
+
+        spiderEngine.runWithRepeat()
+```
