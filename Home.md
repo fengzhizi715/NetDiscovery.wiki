@@ -1,5 +1,3 @@
-Welcome to the NetDiscovery wiki!
-
 NetDiscover 是基于 Vert.x、RxJava 2 等框架实现的爬虫框架。
 
 # 功能特点：
