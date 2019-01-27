@@ -20,3 +20,15 @@ NetDiscovery 是基于 Vert.x、RxJava 2 等框架实现的爬虫框架。
 * 超时控制：支持设置爬虫请求的超时时间；
 * 爬虫的监控
 * agent模块能够对当前服务器的CPU和内存进行实时监控
+
+
+# NetDiscovery 基本原理：
+
+## 1. core 模块的 uml 类图
+![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/netdiscovery_core.png)
+
+## 2.基本原理
+![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/basic_principle.png)
+
+## 3.集群原理
+![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/cluster_principle.png)
