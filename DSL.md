@@ -1,5 +1,28 @@
-
 使用 Kotlin DSL 来编写 NetDiscovery
+
+## 创建Request
+
+```kotlin
+        val request = request {
+
+            url = "https://www.baidu.com/"
+
+            httpMethod = HttpMethod.GET
+
+            spiderName = "tony"
+
+            header {
+
+                "111" to "2222"
+                "333" to "44444"
+            }
+
+            extras {
+
+                "tt" to "qqq"
+            }
+        }
+```
 
 ## 创建Spider
 
