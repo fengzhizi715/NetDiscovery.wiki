@@ -1,5 +1,7 @@
 
-使用 Kotlin DSL 来创建一个爬虫并运行:
+使用 Kotlin DSL 来编写 NetDiscovery
+
+# 创建一个爬虫
 
 ```kotlin
         val spider = spider {
