@@ -39,7 +39,7 @@
         spider.run()
 ```
 
-它等价于下面的java代码
+它等价于下面的 Java 代码
 
 ```java
         Spider.create().name("tony1")
