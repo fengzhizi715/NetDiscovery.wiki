@@ -1,4 +1,4 @@
-使用 Kotlin DSL 来编写 NetDiscovery
+借助于 dsl 模块，可以使用 Kotlin DSL 来编写 NetDiscovery 的各个组件
 
 ## 创建Request
 
