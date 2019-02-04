@@ -1,7 +1,7 @@
 
 使用 Kotlin DSL 来编写 NetDiscovery
 
-# 创建一个爬虫
+## 创建Spider
 
 ```kotlin
         val spider = spider {
@@ -25,7 +25,7 @@
                 .run();
 ```
 
-还可以使用 DSL 来创建 SpiderEngine：
+## 创建 SpiderEngine
 
 ```kotlin
         val spiderEngine = spiderEngine {
