@@ -1,4 +1,4 @@
-NetDiscovery 是基于 Vert.x、RxJava 2 等框架实现的爬虫框架。
+NetDiscovery 是基于 Vert.x、RxJava 2 等开源库实现的爬虫框架。
 
 # 功能特点：
 
