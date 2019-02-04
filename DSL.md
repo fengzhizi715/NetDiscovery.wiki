@@ -1,5 +1,5 @@
 
-使用 DSL 来创建一个爬虫并运行:
+使用 Kotlin DSL 来创建一个爬虫并运行:
 
 ```kotlin
         val spider = spider {
