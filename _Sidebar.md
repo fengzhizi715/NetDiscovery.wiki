@@ -9,6 +9,17 @@
   * yaml
   * properties
 * Downloader
+  * vertx webclient
+  * urlconnection
+  * http client
+  * okhttp3
+  * file
+  * selenium
+      * Chrome
+      * Firefox
+      * IE
+      * Phantomjs
+   * htmlunit
 * Queue
 * Parser
 * Pipeline
