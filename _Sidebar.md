@@ -21,6 +21,11 @@
       * Phantomjs
    * htmlunit
 * Queue
+   * ConcurrentLinkedQueue
+   * Disruptor
+   * Redis
+   * Kafka
+   * Rabbitmq
 * Parser
 * Pipeline
 
