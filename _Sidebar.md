@@ -5,8 +5,10 @@
 
 ## Spider
 
-* Memory
-* Persistence
+* downloader
+* queue
+* parser
+* pipeline
 
 ## SpiderEngine
 
@@ -16,4 +18,4 @@
 
 ## Information
 
-* [ChangeLog](https://github.com/fengzhizi715/RxCache/blob/master/CHANGELOG.md)
+* ChangeLog
