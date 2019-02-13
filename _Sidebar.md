@@ -5,6 +5,9 @@
 
 ## Spider
 
+* Configuration
+  * yaml
+  * properties
 * Downloader
 * Queue
 * Parser
@@ -14,6 +17,7 @@
 
 * User Agent Pools
 * IP Pools
+* Cookies Pools
 * Monitor
 
 ## Kotlin
