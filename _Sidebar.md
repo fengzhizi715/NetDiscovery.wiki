@@ -19,6 +19,9 @@
 ## Kotlin
 
 * DSL
+  * Request
+  * Spider
+  * SpiderEngine
 * Coroutine
 
 ## Information
