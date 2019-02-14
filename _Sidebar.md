@@ -42,7 +42,7 @@
   * Request
   * Spider
   * SpiderEngine
-* Coroutine
+* Coroutines
 
 ## Information
 
