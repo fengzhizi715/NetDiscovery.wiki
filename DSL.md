@@ -1,4 +1,4 @@
-借助于 dsl 模块，可以使用 Kotlin DSL 来编写 NetDiscovery 的各个组件
+在使用 Kotlin 编写爬虫时，可以借助 DSL 来编写 NetDiscovery 的组件。
 
 ## Request
 
@@ -26,8 +26,6 @@
 
 ## Spider
 
-创建Spider
-
 ```kotlin
         val spider = spider {
 
@@ -51,8 +49,6 @@
 ```
 
 ## SpiderEngine
-
-创建 SpiderEngine
 
 ```kotlin
         val spiderEngine = spiderEngine {
