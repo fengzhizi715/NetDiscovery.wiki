@@ -2,8 +2,6 @@
 
 ## Request
 
-创建Request
-
 ```kotlin
         val request = request {
 
