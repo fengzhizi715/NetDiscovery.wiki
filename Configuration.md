@@ -27,3 +27,5 @@ spider:
         idleTimeout: 10
         maxWaitQueueSize: 10
 ```
+
+## properties
