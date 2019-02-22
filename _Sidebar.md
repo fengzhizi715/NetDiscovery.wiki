@@ -7,7 +7,7 @@
 
 * [Configuration](https://github.com/fengzhizi715/NetDiscovery/wiki/Configuration)
   * [yaml](https://github.com/fengzhizi715/NetDiscovery/wiki/Configuration#yaml)
-  * properties
+  * [properties](https://github.com/fengzhizi715/NetDiscovery/wiki/Configuration#properties)
 * Downloader
   * vertx webclient
   * urlconnection
