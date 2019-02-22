@@ -1,7 +1,7 @@
 ## Getting Started
 
-* Introduction
-* Features
+* [Introduction](https://github.com/fengzhizi715/NetDiscovery/wiki#netdiscovery)
+* [Features](https://github.com/fengzhizi715/NetDiscovery/wiki#feature)
 
 ## Spider
 
