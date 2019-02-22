@@ -1,5 +1,7 @@
 在 resources 文件夹下，可以通过配置 application.yaml 或 application.properties 文件，来配置爬虫。
 
+## application.yaml
+
 ```
 spider:
   config:
