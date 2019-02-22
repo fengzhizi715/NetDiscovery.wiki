@@ -38,10 +38,10 @@
 
 ## Kotlin
 
-* DSL
-  * Request
-  * Spider
-  * SpiderEngine
+* [DSL](https://github.com/fengzhizi715/NetDiscovery/wiki/DSL)
+  * [Request](https://github.com/fengzhizi715/NetDiscovery/wiki/DSL#request)
+  * [Spider](https://github.com/fengzhizi715/NetDiscovery/wiki/DSL#spider)
+  * [SpiderEngine](https://github.com/fengzhizi715/NetDiscovery/wiki/DSL#spiderengine)
 * Coroutines
 
 ## Information
