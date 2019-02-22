@@ -38,4 +38,12 @@ spider.config.retryDelayMillis=1000
 spider.config.useConsolePipeline=true
 
 spider.queue.type=default
+
+spider.downloader.type=vertx
+spider.downloader.vertx.options.keepAlive=true
+spider.downloader.vertx.options.reuseAddress=true
+spider.downloader.vertx.options.followRedirects=true
+spider.downloader.vertx.options.connectTimeout=10000
+spider.downloader.vertx.options.idleTimeout=10
+spider.downloader.vertx.options.maxWaitQueueSize=10
 ```
