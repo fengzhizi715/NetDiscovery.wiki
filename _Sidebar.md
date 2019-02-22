@@ -31,6 +31,7 @@
 
 ## [SpiderEngine](https://github.com/fengzhizi715/NetDiscovery/wiki/SpiderEngine)
 
+* Vert.x eventBus
 * User Agent Pools
 * IP Pools
 * Cookies Pools
