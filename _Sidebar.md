@@ -6,7 +6,7 @@
 ## [Spider](https://github.com/fengzhizi715/NetDiscovery/wiki/Spider)
 
 * [Configuration](https://github.com/fengzhizi715/NetDiscovery/wiki/Configuration)
-  * yaml
+  * [yaml](https://github.com/fengzhizi715/NetDiscovery/wiki/Configuration#yaml)
   * properties
 * Downloader
   * vertx webclient
