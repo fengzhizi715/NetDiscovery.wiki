@@ -36,4 +36,6 @@ spider.config.initialDelay=0
 spider.config.maxRetries=3
 spider.config.retryDelayMillis=1000
 spider.config.useConsolePipeline=true
+
+spider.queue.type=default
 ```
