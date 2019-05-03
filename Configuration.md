@@ -43,7 +43,11 @@ spider.config.maxRetries=3
 spider.config.retryDelayMillis=1000
 spider.config.useConsolePipeline=true
 
+spider.request.downloadDelay=0
+
 spider.queue.type=default
+
+spider.pipeline.pipelineDelay =0
 
 spider.downloader.type=vertx
 spider.downloader.vertx.options.keepAlive=true
