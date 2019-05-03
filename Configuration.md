@@ -11,9 +11,15 @@ spider:
     retryDelayMillis: 1000
     useConsolePipeline: true
 
+  request:
+    downloadDelay: 0
+
   queue:
     # default、disruptor
     type: default
+
+  pipeline:
+    pipelineDelay: 0
 
   downloader:
     # vertx、urlConnection、file
