@@ -7,14 +7,14 @@ NetDiscovery 是基于 Vert.x、RxJava 2 等开源库实现的爬虫框架。 **
 * 约定大于配置
 * 模块化设计，便于扩展：支持多种消息队列、多种网络框架，也支持自己实现。
 * 多线程、异步化：底层使用 RxJava 的多线程机制
-* 支持把 Request 添加到正在运行爬虫的Queue中
+* 支持 Request 添加到正在运行爬虫的Queue中
 * 支持 Kotlin 协程
 * 支持 JS 渲染
 * 支持分布式
 * Request 支持自定义header信息
 * Request 支持 debug 功能：在调试时可以使用 RxCache，从而避免多次请求同一个网页。
 * 支持失败重试的机制
-* 从多个纬度控制爬取速度（Pipeline、Request、Download）等等
+* 多纬度控制爬取速度（Pipeline、Request、Download）等等
 * 代理池的整合
 * 支持 User Agent 池、Cookies 池
 * 支持爬虫的深度抓取：能够在 Pipeline 中发起深度抓取的事件。
