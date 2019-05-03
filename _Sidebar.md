@@ -28,6 +28,10 @@
    * Rabbitmq
 * Parser
 * Pipeline
+* Rate limiting
+   * request
+   * download
+   * pipeline
 
 ## [SpiderEngine](https://github.com/fengzhizi715/NetDiscovery/wiki/SpiderEngine)
 
