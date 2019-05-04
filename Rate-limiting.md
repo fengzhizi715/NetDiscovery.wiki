@@ -8,5 +8,7 @@
 ## download
 设置 Request 中的属性 downloadDelay，即可实现下载的限速。
 
+如果 downloadDelay > 0,则 DownloaderDelayTransformer 会生效，会延迟进行下载。
+
 ## pipeline
 设置 Pipeline 中的属性 pipelineDelay，即可实现 Pipeline 的限速。
