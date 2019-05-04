@@ -4,6 +4,7 @@
 
 ## request
 设置 Request 中的属性 sleepTime，即可实现 Request 的限速。
+
 设置 Request 的 autoSleepTime() 方法，可以随机设置 sleepTime 属性，实现 Request 的限速。
 
 ## download
