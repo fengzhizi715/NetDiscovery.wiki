@@ -28,7 +28,7 @@
    * Rabbitmq
 * Parser
 * Pipeline
-* Rate limiting
+* [Rate limiting](https://github.com/fengzhizi715/NetDiscovery/wiki/Rate-limiting)
    * request
    * download
    * pipeline
