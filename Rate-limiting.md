@@ -3,7 +3,10 @@
 在 NetDiscovery 内部支持从多个纬度实现限速。
 
 ## request
+设置 Request 中的属性 sleepTime，即可实现 Request 的限速。
 
 ## download
+设置 Request 中的属性 downloadDelay，即可实现下载的限速。
 
 ## pipeline
+设置 Pipeline 中的属性 pipelineDelay，即可实现 Pipeline 的限速。
