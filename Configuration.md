@@ -44,6 +44,7 @@ spider.config.maxRetries=3
 spider.config.retryDelayMillis=1000
 spider.config.useConsolePipeline=true
 
+spider.request.sleepTime=0
 spider.request.downloadDelay=0
 
 spider.queue.type=default
