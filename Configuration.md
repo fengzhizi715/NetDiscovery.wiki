@@ -13,6 +13,7 @@ spider:
 
   request:
     sleepTime: 0
+    autoSleepTime: false
     downloadDelay: 0
 
   queue:
@@ -45,6 +46,7 @@ spider.config.retryDelayMillis=1000
 spider.config.useConsolePipeline=true
 
 spider.request.sleepTime=0
+spider.request.autoSleepTime=false
 spider.request.downloadDelay=0
 
 spider.queue.type=default
