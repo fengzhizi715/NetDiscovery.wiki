@@ -14,3 +14,5 @@
 
 ## pipeline
 设置 Pipeline 中的属性 pipelineDelay，即可实现 Pipeline 的限速。
+
+## domain
