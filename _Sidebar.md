@@ -32,6 +32,7 @@
    * [request](https://github.com/fengzhizi715/NetDiscovery/wiki/Rate-limiting#request)
    * [download](https://github.com/fengzhizi715/NetDiscovery/wiki/Rate-limiting#download)
    * [pipeline](https://github.com/fengzhizi715/NetDiscovery/wiki/Rate-limiting#pipeline)
+   * [domain](https://github.com/fengzhizi715/NetDiscovery/wiki/Rate-limiting#domain)
 
 ## [SpiderEngine](https://github.com/fengzhizi715/NetDiscovery/wiki/SpiderEngine)
 
