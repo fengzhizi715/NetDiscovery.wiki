@@ -1,4 +1,8 @@
-在 SpiderEngine 中支持添加定时任务 job。虽然在 Spider 中支持简单的定时任务，但是不支持cron表达式。SpiderEngine 的 job 是支持 cron 的，因为使用 Quartz。
+在 SpiderEngine 中支持添加定时任务 job。
+
+虽然在 Spider 中支持简单的定时任务，但是不支持cron表达式。
+
+SpiderEngine 的 job 是支持 cron 的，因为底层使用了 Quartz。
 
 ```java
 package cn.netdiscovery.example;
