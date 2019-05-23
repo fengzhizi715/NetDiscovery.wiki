@@ -3,7 +3,6 @@ NetDiscovery 是基于 Vert.x、RxJava 2 等开源库实现的爬虫框架。 **
 
 # Feature：
 
-
 * 轻量级爬虫
 * 模块化设计，便于扩展：支持多种消息队列、多种网络框架，也支持自己实现。
 * 支持分布式
@@ -20,7 +19,7 @@ NetDiscovery 是基于 Vert.x、RxJava 2 等开源库实现的爬虫框架。 **
 * 支持 URL 去重：使用布隆过滤器
 * 爬虫的监控
 * agent 模块能够对当前服务器的 CPU 和内存进行实时监控
-* 整合 Quartz
+* SpiderEngine 整合 Quartz
 
 # NetDiscovery 基本原理：
 
