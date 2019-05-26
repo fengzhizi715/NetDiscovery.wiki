@@ -4,7 +4,9 @@ NetDiscovery 支持对 Spider、SpiderEngine 的监控。
 
 # SpiderEngine
 
-首先需要单独运行一个 Monitor 进程
+首先，需要在 ZooKeeper 集群创建 /netdiscovery 节点
+
+然后单独运行一个 Monitor 进程
 
 ```java
 public class TestCuratorManager {
@@ -29,4 +31,5 @@ spiderEngine:
 ```
 
 下图反映了 ZooKeeper 如何监控 SpiderEngine 集群。
+
 ![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/SpiderEngines+ZK.png)
