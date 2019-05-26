@@ -4,4 +4,29 @@ NetDiscovery 支持对 Spider、SpiderEngine 的监控。
 
 # SpiderEngine
 
+首先需要单独运行一个 Monitor 进程
+
+```java
+public class TestCuratorManager {
+
+    public static void main(String[] args) {
+
+        CuratorManager curatorManager = new CuratorManager();
+        curatorManager.start();
+    }
+}
+```
+
+然后，在 application.yaml 中配置 useZk、zkStr 属性
+
+```
+spiderEngine:
+  config:
+    port: 8715
+    useMonitor: false
+    useZk: true
+    zkStr: "localhost:2181"
+```
+
+下图反映了 ZooKeeper 如何监控 SpiderEngine 集群。
 ![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/SpiderEngines+ZK.png)
