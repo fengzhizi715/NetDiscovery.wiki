@@ -26,8 +26,11 @@ spiderEngine:
   config:
     port: 8715
     useMonitor: false
-    useZk: true
-    zkStr: "localhost:2181"
+
+  registry:
+    zookeeper:
+      zkStr: "localhost:2181"
+      zkPath: "/netdiscovery"
 ```
 
 下图反映了 ZooKeeper 如何监控 SpiderEngine 集群。
