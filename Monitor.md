@@ -35,4 +35,4 @@ spiderEngine:
 
 下图反映了 ZooKeeper 如何监控 SpiderEngine 集群。
 
-![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/SpiderEngines+ZK.png)
+![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/SpiderEngines Cluster.png)
