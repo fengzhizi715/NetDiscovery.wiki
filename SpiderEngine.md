@@ -36,7 +36,7 @@ http://localhost:{port}/netdiscovery/spider/{spiderName}/status
 |3|让爬虫从暂停中恢复|
 |4|让爬虫停止|
 
-### 4. 
+### 4. 添加url到爬虫引擎
 http://localhost:{port}/netdiscovery/spider/{spiderName}/push
 
 类型：POST
