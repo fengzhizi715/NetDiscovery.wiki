@@ -1,9 +1,11 @@
 SpiderEngine 可以管理引擎中的爬虫，包括爬虫的生命周期。
 ![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/SpiderEngine.png)
 
-还可以对当前服务器的CPU和内存进行实时监控
+可以对当前服务器的CPU和内存进行实时监控
 ![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/metrics_dashboard.png)
 
+
+# SpiderEngine 对外提供的http接口
 
 ### 获取某个爬虫的状态
 http://localhost:{port}/netdiscovery/spider/{spiderName}/detail
