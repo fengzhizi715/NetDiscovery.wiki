@@ -6,7 +6,7 @@ SpiderEngine 可以管理引擎中的爬虫，包括爬虫的生命周期。
 
 
 ### 获取某个爬虫的状态
-http://localhost:{port}/netdiscovery/spider/{spiderName}
+http://localhost:{port}/netdiscovery/spider/{spiderName}/detail
 
 类型：GET
 
