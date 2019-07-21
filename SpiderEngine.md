@@ -7,17 +7,17 @@ SpiderEngine 可以管理引擎中的爬虫，包括爬虫的生命周期。
 
 # SpiderEngine 对外提供的http接口
 
-### 获取某个爬虫的状态
+### 1. 获取某个爬虫的详情
 http://localhost:{port}/netdiscovery/spider/{spiderName}/detail
 
 类型：GET
 
-### 获取SpiderEngine中所有爬虫的状态
+### 2. 获取SpiderEngine中所有爬虫的状态
 http://localhost:{port}/netdiscovery/spiders/
 
 类型：GET
 
-### 修改某个爬虫的状态
+### 3. 修改某个爬虫的状态
 http://localhost:{port}/netdiscovery/spider/{spiderName}/status
 
 类型：POST
@@ -35,3 +35,16 @@ http://localhost:{port}/netdiscovery/spider/{spiderName}/status
 |2|让爬虫暂停|
 |3|让爬虫从暂停中恢复|
 |4|让爬虫停止|
+
+### 4. 
+http://localhost:{port}/netdiscovery/spider/{spiderName}/push
+
+类型：POST
+
+参数说明：
+
+```java
+{
+    "url":xxx   // 将url添加到爬虫引擎某一个爬虫的任务中去
+}
+```
