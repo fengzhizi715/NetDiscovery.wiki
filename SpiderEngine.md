@@ -48,3 +48,8 @@ http://localhost:{port}/netdiscovery/spider/{spiderName}/push
     "url":xxx   // 将url添加到爬虫引擎某一个爬虫的任务中去
 }
 ```
+
+### 5. 获取所有爬虫的定时任务
+http://localhost:{port}/netdiscovery/jobs/
+
+类型：GET
