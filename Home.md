@@ -33,4 +33,4 @@ NetDiscovery 是基于 Vert.x、RxJava 2 等开源库实现的爬虫框架。 **
 ![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/cluster_principle.png)
 
 ## 4.Monitor原理
-![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/SpiderEngine_Cluster.png)
+![](https://github.com/fengzhizi715/NetDiscovery/blob/master/images/SpiderEngine+Etcd_ZK.png)
