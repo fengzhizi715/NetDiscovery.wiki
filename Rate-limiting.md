@@ -1,6 +1,6 @@
 如果爬虫爬取速度太快一定会被对方系统识别, NetDiscovery 可以通过限速来实现反反爬虫。
 
-在 NetDiscovery 内部支持从多个纬度实现限速。
+在 NetDiscovery 内部支持从多个纬度实现限速。具体详见：https://www.jianshu.com/p/9221ec3817fc
 
 ## request
 设置 Request 中的属性 sleepTime，即可实现 Request 的限速。
