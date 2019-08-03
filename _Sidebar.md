@@ -25,7 +25,8 @@
    * Disruptor
    * Redis
    * Kafka
-   * Rabbitmq
+   * RabbitMQ
+   * RocketMQ
 * Parser
 * Pipeline
 * [Rate limiting](https://github.com/fengzhizi715/NetDiscovery/wiki/Rate-limiting)
