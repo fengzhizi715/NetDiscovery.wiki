@@ -49,7 +49,7 @@ http://localhost:{port}/netdiscovery/spider/{spiderName}/push
 }
 ```
 
-### 5. 获取所有爬虫的定时任务
+### 5. 获取容器内所有爬虫的定时任务
 http://localhost:{port}/netdiscovery/jobs/
 
 类型：GET
