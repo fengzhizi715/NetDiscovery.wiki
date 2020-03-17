@@ -1,4 +1,4 @@
-在 resources 文件夹下，可以通过配置 application.conf 文件，来配置爬虫。
+在 resources 文件夹下，可以通过配置 application.conf 文件，来配置爬虫和爬虫引擎。
 
 ## HOCON
 
